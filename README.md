@@ -102,6 +102,8 @@ A iniciativa nasceu de uma necessidade recorrente nos meus próprios projetos: d
 
 Construa com estrutura. Evolua com confiança.
 
+<br>
+
 # Atividade no GitHub
 
 <div align="center">
@@ -152,8 +154,7 @@ Construa com estrutura. Evolua com confiança.
 <div align="center">
 
 ### Obrigado pela visita!
-
-*Até o próximo commit 👋*
+*Até o próximo commit* 👋
 
 </div>
 
