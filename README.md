@@ -21,7 +21,7 @@
 
 <p>
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/flag/br.svg?variant=outline&theme=emerald&mode=dark&label=atuando+no&height=30&fontSize=12&iconSize=10&gap=8&labelGap=4">
+<source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/flag/br.svg?variant=outline&theme=emerald&mode=dark&label=vivendo+no&height=30&fontSize=12&iconSize=10&gap=8&labelGap=4">
 <img src="https://shieldcn.dev/flag/br.svg?variant=outline&theme=emerald&mode=light&label=vivendo+no&height=30&fontSize=12&iconSize=10&gap=8&labelGap=4" alt="Localização: Brasil">
 </picture>
 
