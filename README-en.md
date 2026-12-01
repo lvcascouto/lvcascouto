@@ -69,7 +69,7 @@ I believe good digital products come from balancing design and engineering. That
 
 #### Current Roles
 
-- **Web Development Assistant at [APCD](https://www.linkedin.com/company/apcd-associa%C3%A7%C3%A3o-paulista-de-cirurgi%C3%B5es-dentistas/)** – Developing new features and components, maintaining legacy applications, and translating UI prototypes into production-ready interfaces for high-visibility projects such as [CIOSP](https://www.ciosp.com.br).
+- **Web Development Assistant at [APCD](https://www.linkedin.com/company/apcd-associa%C3%A7%C3%A3o-paulista-de-cirurgi%C3%B5es-dentistas/)** – Implementing new features and components, maintaining legacy applications, and developing interfaces for high-visibility projects such as [CIOSP](https://www.ciosp.com.br).
 
 - **Founder of Lucas Code** – Building an independent Web Development Studio focused on custom digital solutions for brands, professionals and businesses.
 
