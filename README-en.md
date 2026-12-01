@@ -7,17 +7,17 @@
   </a>
 </p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:0229a3,40:0044CC,70:0055FF,100:00AAFF&section=header"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:0229a3,40:0044CC,70:0055FF,100:00AAFF&section=header" alt=""/>
 
 <div align="center">
 <a href="https://git.io/typing-svg" align="center">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=38&duration=2000&pause=600&color=0044CC&center=true&vCenter=true&multiline=true&width=650&height=100&lines=%3CHello+World%2F%3E;Welcome+to+my+GitHub."/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=38&duration=2000&pause=600&color=0044CC&center=true&vCenter=true&multiline=true&width=650&height=100&lines=%3CHello+World%2F%3E;Welcome+to+my+GitHub." alt="Hello World — Welcome to my GitHub"/>
 </a>
 </div>
 
 <br>
 
- # I'm Lucas Couto
+# I'm Lucas Couto
 
 <p>
 <picture>
@@ -160,4 +160,4 @@ It was created to solve a problem I encountered repeatedly while building projec
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:0229a3,40:0044CC,70:0055FF,100:00AAFF&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:0229a3,40:0044CC,70:0055FF,100:00AAFF&section=footer" alt=""/>
