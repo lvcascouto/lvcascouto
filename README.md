@@ -96,7 +96,7 @@ O AXIS oferece uma base estruturada para novos projetos web, reunindo arquitetur
 
 A iniciativa nasceu de uma necessidade recorrente nos meus próprios projetos: deixar de reconstruir a mesma estrutura a cada novo desenvolvimento e dedicar mais tempo ao que realmente diferencia cada produto.
 
-> Estruture primeiro..
+> Estruture primeiro.
 > Defina a identidade.
 > Desenvolva com mais agilidade.
 
@@ -143,7 +143,7 @@ A iniciativa nasceu de uma necessidade recorrente nos meus próprios projetos: d
   <img
     height="180"
     src="https://streak-stats.demolab.com/?user=lvcascouto&theme=transparent&hide_border=true&background=00000000&ring=0044CC&fire=0044CC&currStreakLabel=0044CC&sideLabels=374151&currStreakNum=0229A3&sideNums=374151&dates=6B7280&stroke=0044CC"
-    alt="GitHub contribution streak"
+    alt="equência de contribuições no GitHub"
   >
 </picture>
 
