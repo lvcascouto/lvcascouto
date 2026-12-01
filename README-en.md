@@ -44,26 +44,32 @@
 </picture>
 </a>
 
+<a href="https://www.lvcascode.com.br">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/check%20out%20my-Portfolio-0229a3.svg?variant=outline&mode=dark&logo=ri%3AFaGlobe&logoColor=0229a3&height=30&fontSize=12&iconSize=12&gap=8&labelGap=4">
+<img src="https://shieldcn.dev/badge/check%20out%20my-Portfolio-0229a3.svg?variant=outline&mode=light&logo=ri%3AFaGlobe&logoColor=0229a3&height=30&fontSize=12&iconSize=12&gap=8&labelGap=4" alt="Portfolio">
+</picture>
+</a>
 </p>
 
-I'm a **Front-End Developer** focused on building **high-performance, accessible, responsive and pixel-perfect digital experiences**.
+I'm a **Web Developer focused on Front-End**, interested in building digital experiences that combine visual clarity, functionality and solid technical foundations.
 
-My work moves between two complementary disciplines: translating UI prototypes into faithful, scalable interfaces while turning technical constraints into consistent design solutions; and conceiving digital projects end to end, from visual direction and interface structure to code and implementation.
+My work spans two complementary areas: translating layouts and prototypes into responsive interfaces, and developing digital projects from initial structure to implementation. In both, I connect visual direction, code and user experience to create consistent, well-crafted results.
 
-I work at the intersection of **design and engineering**, where visual clarity, thoughtful interaction and clean, scalable architecture come together. I care about the details that make an interface not only work well, but feel coherent, intentional and purposeful.
+I believe good digital products come from balancing design and engineering. That's why I value attention to detail, organized code and thoughtful decisions that make interfaces intuitive, accessible and ready to evolve.
 
 #### What I Build
 
-- **Front-End Engineering**
-- **UI Engineering & Design Systems**
+- **Front-End Development**
 - **Custom Websites & Digital Experiences**
-- **Accessible, Performant & SEO-Ready Interfaces**
-- **Creative Development**
-- **Open Source & Developer Tools**
+- **Responsive & Accessible Interfaces**
+- **Reusable Components & UI Patterns**
+- **Web Project Structure & Architecture**
+- **Personal Projects & Developer Tools**
 
-#### Current Focus
+#### Current Roles
 
-- **Front-End Developer at [APCD](https://www.linkedin.com/company/apcd-associa%C3%A7%C3%A3o-paulista-de-cirurgi%C3%B5es-dentistas/)** – Developing new features and components, maintaining legacy applications, and translating UI prototypes into production-ready interfaces for high-visibility projects such as [CIOSP](https://www.ciosp.com.br).
+- **Web Development Assistant at [APCD](https://www.linkedin.com/company/apcd-associa%C3%A7%C3%A3o-paulista-de-cirurgi%C3%B5es-dentistas/)** – Developing new features and components, maintaining legacy applications, and translating UI prototypes into production-ready interfaces for high-visibility projects such as [CIOSP](https://www.ciosp.com.br).
 
 - **Founder of Lucas Code** – Building an independent Web Development Studio focused on custom digital solutions for brands, professionals and businesses.
 
@@ -78,7 +84,7 @@ I work at the intersection of **design and engineering**, where visual clarity, 
  
 Each project begins with understanding the **context, identity and goals** behind the idea, then translating them into visual direction, structure and technology. 
  
-From **websites and digital interfaces to Linkverse hubs and custom front-end solutions**, I work across the full development process, connecting strategy, design and engineering to create experiences that are visually coherent, technically sound and built around a clear purpose. 
+From **websites and digital interfaces to Linkverse platforms and custom front-end solutions**, I work across the full development process, connecting strategy, design and engineering to create experiences that are visually coherent, technically sound and built around a clear purpose. 
  
 The goal is simple: not just to build something that works, but to create something that **fits the brand, serves its audience and has a reason to exist**.
 
