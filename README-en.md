@@ -104,8 +104,9 @@ It was created to solve a problem I encountered repeatedly while building projec
 
 *Build with structure. Scale with confidence.*
 
-# GitHub Activity
+<br>
 
+# GitHub Activity
 
 <div align="center">
 
@@ -153,10 +154,9 @@ It was created to solve a problem I encountered repeatedly while building projec
 <br>
 
 <div align="center">
-
+    
 ### Thanks for stopping by
-
-*See you in the next commit 👋*
+*See you in the next commit* 👋
 
 </div>
 
