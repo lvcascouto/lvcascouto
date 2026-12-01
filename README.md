@@ -96,8 +96,8 @@ O AXIS oferece uma base estruturada para novos projetos web, reunindo arquitetur
 
 A iniciativa nasceu de uma necessidade recorrente nos meus próprios projetos: deixar de reconstruir a mesma estrutura a cada novo desenvolvimento e dedicar mais tempo ao que realmente diferencia cada produto.
 
-> Estruture primeiro.
-> Defina a identidade.
+> Estruture primeiro.  
+> Defina a identidade.  
 > Desenvolva com mais agilidade.
 
 *Construa com estrutura. Evolua com confiança.*
