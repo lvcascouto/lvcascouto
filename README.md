@@ -7,11 +7,11 @@
   </a>
 </p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:0229a3,40:0044CC,70:0055FF,100:00AAFF&section=header"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:0229a3,40:0044CC,70:0055FF,100:00AAFF&section=header" alt=""/>
 
 <div align="center">
 <a href="https://git.io/typing-svg" align="center">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=38&duration=2000&pause=600&color=0044CC&center=true&vCenter=true&multiline=true&width=650&height=100&lines=%3CHello+World%2F%3E;Bem-vindo+ao+meu+GitHub."/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=38&duration=2000&pause=600&color=0044CC&center=true&vCenter=true&multiline=true&width=650&height=100&lines=%3CHello+World%2F%3E;Bem-vindo+ao+meu+GitHub." alt="Hello World — Bem-vindo ao meu GitHub"/>
 </a>
 </div>
 
@@ -98,9 +98,9 @@ A iniciativa nasceu de uma necessidade recorrente nos meus próprios projetos: d
 
 > Estruture primeiro..
 > Defina a identidade.
-> Code com mais agilidade.
+> Desenvolva com mais agilidade.
 
-Construa com estrutura. Evolua com confiança.
+*Construa com estrutura. Evolua com confiança.*
 
 <br>
 
@@ -117,7 +117,7 @@ Construa com estrutura. Evolua com confiança.
   <img
     height="180"
     src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=lvcascouto&theme=github"
-    alt="Most used programming languages by commits"
+    alt="Linguagens de programação mais utilizadas nos commits"
   >
 </picture>
 
@@ -130,7 +130,7 @@ Construa com estrutura. Evolua com confiança.
   <img
     height="180"
     src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=lvcascouto&theme=github"
-    alt="GitHub account statistics"
+    alt="Estatísticas da conta no GitHub"
   >
 </picture>
 
@@ -158,4 +158,4 @@ Construa com estrutura. Evolua com confiança.
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:0229a3,40:0044CC,70:0055FF,100:00AAFF&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:0229a3,40:0044CC,70:0055FF,100:00AAFF&section=footer" alt=""/>
