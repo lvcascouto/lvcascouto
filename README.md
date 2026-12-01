@@ -31,30 +31,30 @@
 </picture>
 
 <a href="https://www.linkedin.com/in/lucascouto-dev/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/vamos%20conectar%20no-LinkedIn-0A66C2.svg?variant=outline&mode=dark&logo=ri%3ABsLinkedin&logoColor=0A66C2&height=30&fontSize=12&iconSize=12&gap=8&labelGap=4">
-    <img src="https://shieldcn.dev/badge/vamos%20conectar%20no-LinkedIn-0A66C2.svg?variant=outline&mode=light&logo=ri%3ABsLinkedin&logoColor=0A66C2&height=30&fontSize=12&iconSize=12&gap=8&labelGap=4" alt="LinkedIn">
-  </picture>
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/vamos%20conectar%20no-LinkedIn-0A66C2.svg?variant=outline&mode=dark&logo=ri%3ABsLinkedin&logoColor=0A66C2&height=30&fontSize=12&iconSize=12&gap=8&labelGap=4">
+<img src="https://shieldcn.dev/badge/vamos%20conectar%20no-LinkedIn-0A66C2.svg?variant=outline&mode=light&logo=ri%3ABsLinkedin&logoColor=0A66C2&height=30&fontSize=12&iconSize=12&gap=8&labelGap=4" alt="LinkedIn">
+</picture>
 </a>
 
 <a href="mailto:lucasrcouto.dev@gmail.com">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/envie%20um-Email.svg?variant=outline&theme=rose&mode=dark&logo=gmail&logoColor=EA4335&height=30&fontSize=12&iconSize=12&gap=8&labelGap=4">
-    <img src="https://shieldcn.dev/badge/envie%20um-Email.svg?variant=outline&theme=rose&mode=light&logo=gmail&logoColor=EA4335&height=30&fontSize=12&iconSize=12&gap=8&labelGap=4" alt="Email">
-  </picture>
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/envie%20um-Email.svg?variant=outline&theme=rose&mode=dark&logo=gmail&logoColor=EA4335&height=30&fontSize=12&iconSize=12&gap=8&labelGap=4">
+<img src="https://shieldcn.dev/badge/envie%20um-Email.svg?variant=outline&theme=rose&mode=light&logo=gmail&logoColor=EA4335&height=30&fontSize=12&iconSize=12&gap=8&labelGap=4" alt="Email">
+</picture>
 </a>
 
 <a href="https://www.lvcascode.com.br">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/acesse%20meu-Portf%C3%B3lio-0229a3.svg?variant=outline&mode=dark&logo=ri%3AFaGlobe&logoColor=0229a3&height=30&fontSize=12&iconSize=12&gap=8&labelGap=4">
-    <img src="https://shieldcn.dev/badge/confira%20meu-Portf%C3%B3lio-0229a3.svg?variant=outline&mode=light&logo=ri%3AFaGlobe&logoColor=0229a3&height=30&fontSize=12&iconSize=12&gap=8&labelGap=4" alt="Portfólio">
-  </picture>
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/acesse%20meu-Portf%C3%B3lio-0229a3.svg?variant=outline&mode=dark&logo=ri%3AFaGlobe&logoColor=0229a3&height=30&fontSize=12&iconSize=12&gap=8&labelGap=4">
+<img src="https://shieldcn.dev/badge/acesse%20meu-Portf%C3%B3lio-0229a3.svg?variant=outline&mode=light&logo=ri%3AFaGlobe&logoColor=0229a3&height=30&fontSize=12&iconSize=12&gap=8&labelGap=4" alt="Portfólio">
+</picture>
 </a>
 </p>
 
 Sou **desenvolvedor web com foco em Front-End**, interessado em construir experiências digitais que unam clareza visual, funcionalidade e uma boa estrutura técnica.
 
-Minha atuação transita entre duas frentes, o desenvolvimento de interfaces a partir de layouts e protótipos e a criação de projetos digitais de ponta a ponta. Trabalho conectando direção visual, estrutura e implementação, sempre buscando transformar ideias em experiências consistentes e bem executadas.
+Minha atuação se concentra em duas frentes: desenvolver interfaces a partir de layouts e protótipos e criar projetos digitais de ponta a ponta. Em ambos os casos, conecto direção visual, estrutura e implementação para transformar ideias em experiências consistentes e bem executadas.
 
 Acredito que bons produtos digitais surgem do equilíbrio entre design e engenharia. Por isso, valorizo os detalhes, a organização do código e as decisões que tornam cada interface intuitiva, acessível e preparada para evoluir.
 
@@ -69,7 +69,7 @@ Acredito que bons produtos digitais surgem do equilíbrio entre design e engenha
 
 #### Minha atuação
 
-- **Assistente Programador Web na [APCD](https://www.linkedin.com/company/apcd-associa%C3%A7%C3%A3o-paulista-de-cirurgi%C3%B5es-dentistas/)** – Desenvolvimento de novas funcionalidades e componentes, manutenção de aplicações legadas e desenvolvimento de interfaces para projetos de grande visibilidade, como o [CIOSP](https://www.ciosp.com.br).
+- **Assistente Programador Web na [APCD](https://www.linkedin.com/company/apcd-associa%C3%A7%C3%A3o-paulista-de-cirurgi%C3%B5es-dentistas/)** – Implementação de novas funcionalidades e componentes, manutenção de aplicações legadas e desenvolvimento de interfaces para projetos de grande visibilidade, como o [CIOSP](https://www.ciosp.com.br).
 
 - **Fundador da Lucas Code** – À frente de um estúdio independente de desenvolvimento web, criando soluções digitais sob medida e experiências para marcas, profissionais e negócios.
 
@@ -82,7 +82,7 @@ Acredito que bons produtos digitais surgem do equilíbrio entre design e engenha
 
 A **Lucas Code** é meu estúdio independente de desenvolvimento web, dedicado à criação de **soluções digitais sob medida para marcas, profissionais e negócios**.
 
-Cada projeto começa pela **compreensão do contexto, da identidade e dos objetivos envolvidos**. A partir disso, trabalho na construção da direção visual, da estrutura e da implementação, conectando estratégia, design e desenvolvimento.
+Cada projeto começa com a **compreensão do contexto, da identidade e dos objetivos do negócio**. A partir disso, trabalho na construção da direção visual, da estrutura e da implementação, conectando estratégia, design e desenvolvimento.
 
 O trabalho abrange **websites, interfaces digitais, plataformas Linkverse e soluções Front-End personalizadas**. Mais do que desenvolver páginas, busco criar experiências coerentes com a identidade de cada negócio, relevantes para seu público e construídas com um propósito claro.
 
@@ -96,9 +96,11 @@ O AXIS oferece uma base estruturada para novos projetos web, reunindo arquitetur
 
 A iniciativa nasceu de uma necessidade recorrente nos meus próprios projetos: deixar de reconstruir a mesma estrutura a cada novo desenvolvimento e dedicar mais tempo ao que realmente diferencia cada produto.
 
-> Structure first.
-> Identity second.
-> Code faster.
+> Estruture primeiro..
+> Defina a identidade.
+> Code com mais agilidade.
+
+Construa com estrutura. Evolua com confiança.
 
 # Atividade no GitHub
 
