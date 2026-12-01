@@ -104,19 +104,43 @@ A iniciativa nasceu de uma necessidade recorrente nos meus próprios projetos: d
 
 <div align="center">
 
+<!-- Most Commit Language -->
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=lvcascouto&theme=transparent&hide_border=true&background=00000000&ring=0055FF&fire=0055FF&currStreakLabel=60A5FA&sideLabels=F2F5F9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9CA3AF&stroke=0044CC">
-<img height="180" src="https://streak-stats.demolab.com/?user=lvcascouto&theme=transparent&hide_border=true&background=00000000&ring=0044CC&fire=0044CC&currStreakLabel=0044CC&sideLabels=374151&currStreakNum=0229A3&sideNums=374151&dates=6B7280&stroke=0044CC" alt="GitHub Streak">
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=lvcascouto&theme=github_dark"
+  >
+  <img
+    height="180"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=lvcascouto&theme=github"
+    alt="Most used programming languages by commits"
+  >
 </picture>
 
+<!-- GitHub Stats -->
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=lvcascouto&theme=transparent&hide_border=true&background=00000000&ring=0055FF&fire=0055FF&currStreakLabel=60A5FA&sideLabels=F2F5F9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9CA3AF&stroke=0044CC">
-<img src="http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=lvcascouto&theme=transparent&hide_border=true&background=00000000&ring=0044CC&fire=0044CC&currStreakLabel=0044CC&sideLabels=374151&currStreakNum=0229A3&sideNums=374151&dates=6B7280&stroke=0044CC" alt="Most Commit Language">
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=lvcascouto&theme=github_dark"
+  >
+  <img
+    height="180"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=lvcascouto&theme=github"
+    alt="GitHub account statistics"
+  >
 </picture>
 
+<!-- GitHub Streak -->
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="http://github-profile-summary-cards.vercel.app/api/cards/stats?username=lvcascouto&theme=transparent&hide_border=true&background=00000000&ring=0055FF&fire=0055FF&currStreakLabel=60A5FA&sideLabels=F2F5F9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9CA3AF&stroke=0044CC">
-<img src="http://github-profile-summary-cards.vercel.app/api/cards/stats?username=lvcascouto&theme=transparent&hide_border=true&background=00000000&ring=0044CC&fire=0044CC&currStreakLabel=0044CC&sideLabels=374151&currStreakNum=0229A3&sideNums=374151&dates=6B7280&stroke=0044CC" alt="GitHub Stats">
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://streak-stats.demolab.com/?user=lvcascouto&theme=transparent&hide_border=true&background=00000000&ring=0055FF&fire=0055FF&currStreakLabel=60A5FA&sideLabels=F2F5F9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9CA3AF&stroke=0044CC"
+  >
+  <img
+    height="180"
+    src="https://streak-stats.demolab.com/?user=lvcascouto&theme=transparent&hide_border=true&background=00000000&ring=0044CC&fire=0044CC&currStreakLabel=0044CC&sideLabels=374151&currStreakNum=0229A3&sideNums=374151&dates=6B7280&stroke=0044CC"
+    alt="GitHub contribution streak"
+  >
 </picture>
 
 </div>
