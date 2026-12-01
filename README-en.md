@@ -98,8 +98,8 @@ AXIS provides a structured starting point for web projects, combining **architec
 
 It was created to solve a problem I encountered repeatedly while building projects: spending time rebuilding the same foundation instead of focusing on the experience itself.
 
-> Structure first.
-> Identity second.
+> Structure first.  
+> Identity second.  
 > Code faster.
 
 *Build with structure. Scale with confidence.*
