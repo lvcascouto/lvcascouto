@@ -20,7 +20,14 @@
 # I'm Lucas Couto
 
 <p>
+<a href="https://www.linkedin.com/in/lucascouto-dev/">
 <picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/let's%20connect%20on-LinkedIn-0A66C2.svg?variant=outline&mode=dark&logo=ri%3ABsLinkedin&logoColor=0A66C2&height=30&fontSize=12&iconSize=12&gap=8&labelGap=4">
+<img src="https://shieldcn.dev/badge/let's%20connect%20on-LinkedIn-0A66C2.svg?variant=outline&mode=light&logo=ri%3ABsLinkedin&logoColor=0A66C2&height=30&fontSize=12&iconSize=12&gap=8&labelGap=4" alt="LinkedIn">
+</picture>
+</a>
+   
+<!-- <picture>
 <source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/flag/br.svg?variant=outline&theme=emerald&mode=dark&label=based+in&height=30&fontSize=12&iconSize=10&gap=8&labelGap=4">
 <img src="https://shieldcn.dev/flag/br.svg?variant=outline&theme=emerald&mode=light&label=based+in&height=30&fontSize=12&iconSize=10&gap=8&labelGap=4" alt="Based in Brazil">
 </picture>
@@ -28,14 +35,7 @@
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/powered%20by-Coffee-6F4E37.svg?variant=outline&mode=dark&logo=ri%3AFaCoffee&logoColor=6F4E37&height=30&fontSize=12&iconSize=11&gap=8&labelGap=4">
 <img src="https://shieldcn.dev/badge/powered%20by-Coffee-6F4E37.svg?variant=outline&mode=light&logo=ri%3AFaCoffee&logoColor=6F4E37&height=30&fontSize=12&iconSize=11&gap=8&labelGap=4" alt="Powered by Coffee">
-</picture>
-
-<a href="https://www.linkedin.com/in/lucascouto-dev/">
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/let's%20connect%20on-LinkedIn-0A66C2.svg?variant=outline&mode=dark&logo=ri%3ABsLinkedin&logoColor=0A66C2&height=30&fontSize=12&iconSize=12&gap=8&labelGap=4">
-<img src="https://shieldcn.dev/badge/let's%20connect%20on-LinkedIn-0A66C2.svg?variant=outline&mode=light&logo=ri%3ABsLinkedin&logoColor=0A66C2&height=30&fontSize=12&iconSize=12&gap=8&labelGap=4" alt="LinkedIn">
-</picture>
-</a>
+</picture> -->
 
 <a href="mailto:lucasrcouto.dev@gmail.com">
 <picture>
@@ -60,12 +60,11 @@ I believe good digital products come from balancing design and engineering. That
 
 #### What I Build
 
-- **Front-End Development**
 - **Custom Websites & Digital Experiences**
-- **Responsive & Accessible Interfaces**
+- **Responsive, Accessible and Performance Interfaces**
+- **Personal Projects & Developer Tools**
 - **Reusable Components & UI Patterns**
 - **Web Project Structure & Architecture**
-- **Personal Projects & Developer Tools**
 
 #### Current Roles
 
