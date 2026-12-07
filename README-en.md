@@ -67,7 +67,7 @@ I believe good digital products come from balancing design and engineering. That
 # <img src="/assets/logo-lucascode.svg" width="44" align="absmiddle" alt="Logo Lucas Code" /> LUCAS CODE
 [![badge](https://shieldcn.dev/badge/visit%20my-Website-011259.svg?logo=ri%3AFaGlobe&logoColor=f5f8ff&height=30&fontSize=12&iconSize=14&gap=8&labelGap=4)](https://www.lvcascode.com.br)
 [![badge](https://shieldcn.dev/badge/contact-Lucas%20Code-0229a3.svg?logo=gmail&logoColor=f5f8ff&height=30&fontSize=12&iconSize=14&gap=8&labelGap=4)](mailto:lvcas.code@gmail.com)
-[![badge](https://shieldcn.dev/badge/follow%20on-Instagram-0044cc.svg?logo=ri%3APiInstagramLogoFill&logoColor=f5f8ff&height=30&fontSize=12&iconSize=14&gap=8&labelGap=4)](https://www.instagram.com/lvcascode)
+[![badge](https://shieldcn.dev/badge/follow%20on-Instagram-0044cc.svg?logo=ri%3APiInstagramLogoFill&logoColor=f5f8ff&height=30&fontSize=12&iconSize=14&gap=8&labelGap=4)](https://www.instagram.com/lucascode.studio)
 
 **Lucas Code** is my independent Web Development Studio, focused on building **custom digital experiences for brands, professionals and businesses**. 
  
