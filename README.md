@@ -67,7 +67,7 @@ Acredito que bons produtos digitais surgem do equilíbrio entre design e engenha
 # <img src="/assets/logo-lucascode.svg" width="44" align="absmiddle" alt="Logo Lucas Code" /> LUCAS CODE
 [![badge](https://shieldcn.dev/badge/acesse%20meu-Website-011259.svg?logo=ri%3AFaGlobe&logoColor=f5f8ff&height=30&fontSize=12&iconSize=14&gap=8&labelGap=4)](https://www.lvcascode.com.br)
 [![badge](https://shieldcn.dev/badge/contate%20a-Lucas%20Code-0229a3.svg?logo=gmail&logoColor=f5f8ff&height=30&fontSize=12&iconSize=14&gap=8&labelGap=4)](mailto:lvcas.code@gmail.com)
-[![badge](https://shieldcn.dev/badge/siga%20no-Instagram-0044cc.svg?logo=ri%3APiInstagramLogoFill&logoColor=f5f8ff&height=30&fontSize=12&iconSize=14&gap=8&labelGap=4)](https://www.instagram.com/lvcascode)
+[![badge](https://shieldcn.dev/badge/siga%20no-Instagram-0044cc.svg?logo=ri%3APiInstagramLogoFill&logoColor=f5f8ff&height=30&fontSize=12&iconSize=14&gap=8&labelGap=4)](https://www.instagram.com/lucascode.studio)
 
 A **Lucas Code** é meu estúdio independente de desenvolvimento web, dedicado à criação de **soluções digitais sob medida para marcas, profissionais e negócios**.
 
