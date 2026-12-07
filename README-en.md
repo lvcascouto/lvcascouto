@@ -155,7 +155,7 @@ It was created to solve a problem I encountered repeatedly while building projec
 <div align="center">
     
 ### Thanks for stopping by
-*See you in the next commit* 👋
+*See you in the next commit*
 
 </div>
 
