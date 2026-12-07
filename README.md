@@ -20,7 +20,14 @@
 # Eu sou Lucas Couto
 
 <p>
+<a href="https://www.lvcascode.com.br">
 <picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/acesse%20meu-Portf%C3%B3lio-0044CC.svg?variant=outline&mode=dark&logo=ri%3AFaGlobe&logoColor=0044CC&height=30&fontSize=12&iconSize=12&gap=8&labelGap=4">
+<img src="https://shieldcn.dev/badge/acesse%20meu-Portf%C3%B3lio-0044CC.svg?variant=outline&mode=light&logo=ri%3AFaGlobe&logoColor=0044CC&height=30&fontSize=12&iconSize=12&gap=8&labelGap=4" alt="Portfólio">
+</picture>
+</a>
+    
+<!-- <picture>
 <source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/flag/br.svg?variant=outline&theme=emerald&mode=dark&label=vivendo+no&height=30&fontSize=12&iconSize=10&gap=8&labelGap=4">
 <img src="https://shieldcn.dev/flag/br.svg?variant=outline&theme=emerald&mode=light&label=vivendo+no&height=30&fontSize=12&iconSize=10&gap=8&labelGap=4" alt="Localização: Brasil">
 </picture>
@@ -28,7 +35,7 @@
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/movido%20a-Caf%C3%A9-6F4E37.svg?variant=outline&mode=dark&logo=ri%3AFaCoffee&logoColor=6F4E37&height=30&fontSize=12&iconSize=11&gap=8&labelGap=4">
 <img src="https://shieldcn.dev/badge/movido%20a-Caf%C3%A9-6F4E37.svg?variant=outline&mode=light&logo=ri%3AFaCoffee&logoColor=6F4E37&height=30&fontSize=12&iconSize=11&gap=8&labelGap=4" alt="Movido a Café">
-</picture>
+</picture> -->
 
 <a href="https://www.linkedin.com/in/lucascouto-dev/">
 <picture>
@@ -43,13 +50,6 @@
 <img src="https://shieldcn.dev/badge/envie%20um-Email.svg?variant=outline&theme=rose&mode=light&logo=gmail&logoColor=EA4335&height=30&fontSize=12&iconSize=12&gap=8&labelGap=4" alt="Email">
 </picture>
 </a>
-
-<a href="https://www.lvcascode.com.br">
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/acesse%20meu-Portf%C3%B3lio-0229a3.svg?variant=outline&mode=dark&logo=ri%3AFaGlobe&logoColor=0229a3&height=30&fontSize=12&iconSize=12&gap=8&labelGap=4">
-<img src="https://shieldcn.dev/badge/acesse%20meu-Portf%C3%B3lio-0229a3.svg?variant=outline&mode=light&logo=ri%3AFaGlobe&logoColor=0229a3&height=30&fontSize=12&iconSize=12&gap=8&labelGap=4" alt="Portfólio">
-</picture>
-</a>
 </p>
 
 Sou **desenvolvedor web com foco em Front-End**, interessado em construir experiências digitais que unam clareza visual, funcionalidade e uma boa estrutura técnica.
@@ -60,12 +60,11 @@ Acredito que bons produtos digitais surgem do equilíbrio entre design e engenha
 
 #### O que desenvolvo
 
-- **Desenvolvimento Front-End**
 - **Websites e experiências digitais sob medida**
-- **Interfaces responsivas e acessíveis**
+- **Interfaces responsivas, acessíveis e performáticas**
+- **Projetos autorais e ferramentas para desenvolvimento**
 - **Componentes reutilizáveis e padrões de interface**
 - **Estruturação e arquitetura de projetos web**
-- **Projetos autorais e ferramentas para desenvolvimento**
 
 #### Minha atuação
 
@@ -154,7 +153,7 @@ A iniciativa nasceu de uma necessidade recorrente nos meus próprios projetos: d
 <div align="center">
 
 ### Obrigado pela visita!
-*Até o próximo commit* 👋
+*Até o próximo commit*
 
 </div>
 
