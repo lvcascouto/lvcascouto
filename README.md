@@ -22,20 +22,10 @@
 <p>
 <a href="https://www.lvcascode.com.br">
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/acesse%20meu-Portf%C3%B3lio-0044CC.svg?variant=outline&mode=dark&logo=ri%3AFaGlobe&logoColor=0044CC&height=30&fontSize=12&iconSize=12&gap=8&labelGap=4">
-<img src="https://shieldcn.dev/badge/acesse%20meu-Portf%C3%B3lio-0044CC.svg?variant=outline&mode=light&logo=ri%3AFaGlobe&logoColor=0044CC&height=30&fontSize=12&iconSize=12&gap=8&labelGap=4" alt="Portfólio">
+<source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/acesse%20meu-Portf%C3%B3lio-0229a3.svg?variant=outline&mode=dark&logo=ri%3AFaGlobe&logoColor=0229a3&height=30&fontSize=12&iconSize=12&gap=8&labelGap=4">
+<img src="https://shieldcn.dev/badge/acesse%20meu-Portf%C3%B3lio-0229a3.svg?variant=outline&mode=light&logo=ri%3AFaGlobe&logoColor=0229a3&height=30&fontSize=12&iconSize=12&gap=8&labelGap=4" alt="Portfólio">
 </picture>
 </a>
-    
-<!-- <picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/flag/br.svg?variant=outline&theme=emerald&mode=dark&label=vivendo+no&height=30&fontSize=12&iconSize=10&gap=8&labelGap=4">
-<img src="https://shieldcn.dev/flag/br.svg?variant=outline&theme=emerald&mode=light&label=vivendo+no&height=30&fontSize=12&iconSize=10&gap=8&labelGap=4" alt="Localização: Brasil">
-</picture>
-
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/movido%20a-Caf%C3%A9-6F4E37.svg?variant=outline&mode=dark&logo=ri%3AFaCoffee&logoColor=6F4E37&height=30&fontSize=12&iconSize=11&gap=8&labelGap=4">
-<img src="https://shieldcn.dev/badge/movido%20a-Caf%C3%A9-6F4E37.svg?variant=outline&mode=light&logo=ri%3AFaCoffee&logoColor=6F4E37&height=30&fontSize=12&iconSize=11&gap=8&labelGap=4" alt="Movido a Café">
-</picture> -->
 
 <a href="https://www.linkedin.com/in/lucascouto-dev/">
 <picture>
